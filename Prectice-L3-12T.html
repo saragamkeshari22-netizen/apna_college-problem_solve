@@ -1,0 +1,27 @@
+<!--select elements -->
+<!--range kitana valuem click karana hai utana set karo sahi na -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="/server"></form>
+    <div>
+        choose your profession 
+        <select name ="profession" id="profession">
+            <option>select your option</option>
+            <option value="stu" selected>student</option>
+            <option value="dev">developer</option>
+        </select>
+    </div>
+    <div>
+        <label for="vol">select your volume level :</label>
+        <input type="range" id="vol" min="0" max="100" name="vol" step="10" value="70">
+    </div>
+    <button>submit</button>
+    </form>
+</body>
+</html>
